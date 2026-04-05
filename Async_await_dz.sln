@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Async_await_dz", "Async_await_dz\Async_await_dz.csproj", "{530413EC-9CE1-457B-AB37-0BCF351DC230}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileCopier", "FileCopier\FileCopier.csproj", "{DDA77E86-041A-464E-B33C-F4A47F9E4CDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{530413EC-9CE1-457B-AB37-0BCF351DC230}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{530413EC-9CE1-457B-AB37-0BCF351DC230}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{530413EC-9CE1-457B-AB37-0BCF351DC230}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{530413EC-9CE1-457B-AB37-0BCF351DC230}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDA77E86-041A-464E-B33C-F4A47F9E4CDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDA77E86-041A-464E-B33C-F4A47F9E4CDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDA77E86-041A-464E-B33C-F4A47F9E4CDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDA77E86-041A-464E-B33C-F4A47F9E4CDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7952CE2-384A-4BE1-9996-16812B65F87B}
+	EndGlobalSection
+EndGlobal
